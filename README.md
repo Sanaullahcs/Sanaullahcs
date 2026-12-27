@@ -61,6 +61,8 @@ Most of my client work lives in private repositories. These are public.
   <tr><td><b>Payments &amp; ops</b></td><td>Stripe · Git · CI/CD</td></tr>
 </table>
 
+<br>
+
 <a href="https://www.aisavr.com/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
