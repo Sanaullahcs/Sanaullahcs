@@ -59,13 +59,13 @@ Most of my client work lives in private repositories. These are public.
 
 ## Toolkit
 
-| | |
-|:--|:--|
-| **AI** | LLM APIs (OpenAI, Claude) · agents and tool use · retrieval · prompt design · AI coding agents |
-| **Web** | TypeScript · Next.js · React · Vue · Tailwind CSS |
-| **Backend** | Laravel · Node.js · Python · REST APIs · MySQL · PostgreSQL |
-| **Mobile** | React Native · Expo |
-| **Payments &amp; ops** | Stripe · Git · CI/CD |
+<table>
+  <tr><td><b>AI</b></td><td>LLM APIs (OpenAI, Claude) · agents and tool use · retrieval · prompt design · AI coding agents</td></tr>
+  <tr><td><b>Web</b></td><td>TypeScript · Next.js · React · Vue · Tailwind CSS</td></tr>
+  <tr><td><b>Backend</b></td><td>Laravel · Node.js · Python · REST APIs · MySQL · PostgreSQL</td></tr>
+  <tr><td><b>Mobile</b></td><td>React Native · Expo</td></tr>
+  <tr><td><b>Payments &amp; ops</b></td><td>Stripe · Git · CI/CD</td></tr>
+</table>
 
 ## Work with me
 
