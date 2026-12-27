@@ -14,35 +14,29 @@ Teams bring me in when they want an idea turned into working software quickly, w
 
 ## What I build
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h4>Agents &amp; LLM products</h4>
-      Assistants, copilots and automations built on LLM APIs — with retrieval, tool use, and guardrails that hold up with real users.
-    </td>
-    <td width="33%" valign="top">
-      <h4>Full-stack platforms</h4>
-      SaaS products, dashboards and internal tools in Next.js, React, Vue and Laravel, from data model to deployed interface.
-    </td>
-    <td width="33%" valign="top">
-      <h4>Mobile apps</h4>
-      Cross-platform apps in React Native that share one design language and one backend with the web product.
-    </td>
-  </tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/services-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/services-light.svg">
+  <img src="assets/services-dark.svg" width="100%" alt="What I build: agents and LLM products with retrieval, tool use and guardrails; full-stack SaaS platforms, dashboards and internal tools; cross-platform React Native mobile apps.">
+</picture>
 
 ## How I work
 
 AI-powered development is a process, not a shortcut. Mine has four steps.
 
-| | Step | What happens |
-|:--|:--|:--|
-| **01** | **Frame** | Pin down the user, the outcome and the smallest version worth shipping. |
-| **02** | **Prototype** | Use AI coding agents to get a working slice in front of people within days. |
-| **03** | **Engineer** | Harden what survives: types, tests, reviews, performance, security. |
-| **04** | **Ship** | Deploy, measure, and keep iterating on what the numbers say. |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/process-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/process-light.svg">
+  <img src="assets/process-dark.svg" width="100%" alt="01 Frame: pin down the user, the outcome and the smallest thing to ship. 02 Prototype: AI agents get a working slice in front of people in days. 03 Engineer: types, tests, reviews, performance and security. 04 Ship: deploy, measure and iterate on what the numbers say.">
+</picture>
 
-Every line an agent writes is read, tested and owned by me before it ships.
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/agent-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/agent-light.svg">
+  <img src="assets/agent-dark.svg" width="100%" alt="Agents write. I read, test and own every line. AI gives the speed; engineering discipline keeps it shippable.">
+</picture>
 
 ## Selected open work
 
@@ -67,8 +61,16 @@ Most of my client work lives in private repositories. These are public.
   <tr><td><b>Payments &amp; ops</b></td><td>Stripe · Git · CI/CD</td></tr>
 </table>
 
-## Work with me
+<a href="https://www.aisavr.com/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
+  <img src="assets/footer-dark.svg" width="100%" alt="Work with me. Have a product to build? A few projects at a time, each one built properly.">
+</picture>
+</a>
 
-I take on a small number of projects at a time. If you have a product to build or an AI feature to add, I'd like to hear about it.
-
-**[aisavr.com](https://www.aisavr.com/)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/thesanaullah/)**
+<p align="center">
+  <a href="https://www.aisavr.com/"><b>aisavr.com</b></a> &nbsp;·&nbsp;
+  <a href="https://devs99.com/"><b>devs99.com</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/thesanaullah/"><b>LinkedIn</b></a>
+</p>

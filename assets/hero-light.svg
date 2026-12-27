@@ -33,6 +33,12 @@
       <circle r="24" fill="#4A2FF0" stroke="none"/>
       <path d="M0-13C1.6-4.4 4.4-1.6 13 0 4.4 1.6 1.6 4.4 0 13-1.6 4.4-4.4 1.6-13 0-4.4-1.6-1.6-4.4 0-13Z" fill="#F7F6F1" stroke="none"/>
     </g>
+    <g id="pills" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="12" letter-spacing="1.2">
+      <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="6s" begin="0s" repeatCount="indefinite"/><rect x="836" y="150" width="86" height="28" rx="14" fill="#F7F6F1" stroke="#D5D3CA"/><circle cx="851" cy="164" r="3" fill="#4A2FF0"/><text x="861" y="168" fill="#4A4D58">agents</text></g>
+      <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="6s" begin="1.2s" repeatCount="indefinite"/><rect x="1078" y="128" width="103" height="28" rx="14" fill="#F7F6F1" stroke="#D5D3CA"/><circle cx="1093" cy="142" r="3" fill="#4A2FF0"/><text x="1103" y="146" fill="#4A4D58">llm apps</text></g>
+      <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="6s" begin="2.4s" repeatCount="indefinite"/><rect x="1066" y="352" width="94" height="28" rx="14" fill="#F7F6F1" stroke="#D5D3CA"/><circle cx="1081" cy="366" r="3" fill="#4A2FF0"/><text x="1091" y="370" fill="#4A4D58">shipped</text></g>
+      <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="6s" begin="3.6s" repeatCount="indefinite"/><rect x="826" y="318" width="120" height="28" rx="14" fill="#F7F6F1" stroke="#D5D3CA"/><circle cx="841" cy="332" r="3" fill="#4A2FF0"/><text x="851" y="336" fill="#4A4D58">full-stack</text></g>
+    </g>
   </g>
   <rect x=".5" y=".5" width="1199" height="439" rx="23.5" fill="none" stroke="#DEDCD3"/>
   <g font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="13" letter-spacing="2.4" fill="#6B6E7A">

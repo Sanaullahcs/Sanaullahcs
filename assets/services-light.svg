@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="What I build: agents and LLM products, full-stack platforms, mobile apps">
+<title>What I build: agents and LLM products, full-stack platforms, mobile apps</title>
+<g transform="translate(0 0)">
+<rect x=".75" y=".75" width="382.5" height="338.5" rx="20" fill="#FFFFFF" stroke="#DEDCD3" stroke-width="1.5"/>
+<g transform="translate(34 36)"><g fill="none" stroke="#0E0F13" stroke-width="1.75" stroke-linecap="round">
+         <path d="M48 48 16 20M48 48 84 26M48 48 30 86M48 48 80 78" stroke="#6B6E7A" stroke-dasharray="2 5"/>
+         <circle cx="16" cy="20" r="7"/><circle cx="84" cy="26" r="5"/><circle cx="30" cy="86" r="5"/><circle cx="80" cy="78" r="8"/>
+         <circle cx="48" cy="48" r="14" fill="#4A2FF0" stroke="none"/>
+         <circle cx="48" cy="48" r="14" stroke="#4A2FF0"><animate attributeName="r" values="14;30" dur="2.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="2.8s" repeatCount="indefinite"/></circle>
+       </g></g>
+<text x="350" y="56" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" letter-spacing="2" fill="#6B6E7A">01</text>
+<text x="34" y="196" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="27" font-weight="600" letter-spacing="-.6" fill="#0E0F13">Agents &amp; LLM products</text>
+<text font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#4A4D58"><tspan x="34" y="234">Assistants, copilots and automations</tspan><tspan x="34" y="261">with retrieval, tool use and</tspan><tspan x="34" y="288">guardrails that hold up in production.</tspan></text>
+</g>
+<g transform="translate(408 0)">
+<rect x=".75" y=".75" width="382.5" height="338.5" rx="20" fill="#FFFFFF" stroke="#DEDCD3" stroke-width="1.5"/>
+<g transform="translate(34 36)"><g fill="#FFFFFF" stroke="#0E0F13" stroke-width="1.75" stroke-linejoin="round">
+         <path d="M48 52 90 70 48 88 6 70Z" stroke="#6B6E7A"/>
+         <path d="M48 34 90 52 48 70 6 52Z"/>
+         <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="4s" repeatCount="indefinite"/>
+         <path d="M48 14 90 32 48 50 6 32Z" fill="#4A2FF0" stroke="#4A2FF0"/></g>
+       </g></g>
+<text x="350" y="56" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" letter-spacing="2" fill="#6B6E7A">02</text>
+<text x="34" y="196" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="27" font-weight="600" letter-spacing="-.6" fill="#0E0F13">Full-stack platforms</text>
+<text font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#4A4D58"><tspan x="34" y="234">SaaS products, dashboards and</tspan><tspan x="34" y="261">internal tools — from data model</tspan><tspan x="34" y="288">to deployed interface.</tspan></text>
+</g>
+<g transform="translate(816 0)">
+<rect x=".75" y=".75" width="382.5" height="338.5" rx="20" fill="#FFFFFF" stroke="#DEDCD3" stroke-width="1.5"/>
+<g transform="translate(34 36)"><g fill="none" stroke="#0E0F13" stroke-width="1.75" stroke-linecap="round">
+         <rect x="22" y="4" width="52" height="90" rx="11"/>
+         <path d="M42 13h12" stroke="#6B6E7A"/>
+         <rect x="31" y="26" width="26" height="12" rx="6" stroke="#6B6E7A"/>
+         <rect x="37" y="46" width="28" height="12" rx="6" fill="#4A2FF0" stroke="none"/>
+         <rect x="31" y="66" width="20" height="12" rx="6" stroke="#6B6E7A"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.5;.6;1" dur="3.6s" repeatCount="indefinite"/></rect>
+       </g></g>
+<text x="350" y="56" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" letter-spacing="2" fill="#6B6E7A">03</text>
+<text x="34" y="196" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="27" font-weight="600" letter-spacing="-.6" fill="#0E0F13">Mobile apps</text>
+<text font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#4A4D58"><tspan x="34" y="234">Cross-platform React Native apps</tspan><tspan x="34" y="261">sharing one design language and</tspan><tspan x="34" y="288">one backend with the web.</tspan></text>
+</g>
+
+</svg>
