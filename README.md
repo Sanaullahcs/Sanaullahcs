@@ -50,12 +50,12 @@ Most of my client work lives in private repositories. These are public.
 
 | Project | What it is | Stack |
 |:--|:--|:--|
-| [**Ai-doctor**](https://github.com/Sanaullahcs/Ai-doctor) | AI health-assistant mobile app | React Native · Expo |
-| [**ai-tools**](https://github.com/Sanaullahcs/ai-tools) | A suite of AI utilities with its own API | Vue · Node |
+| [**Ai-doctor**](https://github.com/Sanaullahcs/Ai-doctor) | Mobile client for an AI doctor assistant | React Native · Expo |
+| [**ai-tools**](https://github.com/Sanaullahcs/ai-tools) | AI tools web app with its own API | Vue · Laravel |
 | [**openAI-Chatgpt-Api-Collection**](https://github.com/Sanaullahcs/openAI-Chatgpt-Api-Collection) | Ready-to-run Postman collection for the OpenAI API | Postman |
 | [**StripeAPICollection**](https://github.com/Sanaullahcs/StripeAPICollection) | Postman collection covering the Stripe API | Postman |
 | [**Smart-Hiring-System**](https://github.com/Sanaullahcs/Smart-Hiring-System-Vue3-And-Laravel10) | Hiring platform front end | Vue 3 · Laravel 10 |
-| [**Laravel11-Blog-API-Template**](https://github.com/Sanaullahcs/Laravel11-Blog-website-API-Template) | Starter API for blog and content sites | Laravel 11 |
+| [**linkmail**](https://github.com/Sanaullahcs/linkmail) | Full-stack email outreach app with scraping and delivery | Express · Puppeteer · Nodemailer |
 
 ## Toolkit
 
